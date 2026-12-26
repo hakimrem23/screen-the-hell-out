@@ -1,19 +1,20 @@
 {
-  "last_run_utc": "2026-12-25T10:50:55+00:00",
+  "last_run_utc": "2026-12-26T10:21:10+00:00",
   "universe_count": 5854,
-  "ever_scanned": 5370,
+  "ever_scanned": 5372,
   "batch_requested": 150,
-  "batch_succeeded": 144,
-  "batch_failed": 6,
-  "cursor": 1048,
+  "batch_succeeded": 143,
+  "batch_failed": 7,
+  "cursor": 1186,
   "source_status": "NASDAQ Trader symbol lists; equity exclusion is best effort",
   "failed_examples": [
-    "PLCI: Insufficient valid daily candles (need at least 201)",
-    "NSTR: Insufficient valid daily candles (need at least 201)",
-    "BRVE: Insufficient valid daily candles (need at least 201)",
-    "IPVV: Insufficient valid daily candles (need at least 201)",
-    "MFP: Insufficient valid daily candles (need at least 201)",
-    "MBGL: Insufficient valid daily candles (need at least 201)"
+    "NCO: Insufficient valid daily candles (need at least 201)",
+    "XFLH: Need at least 240 completed daily candles",
+    "RMIX: Insufficient valid daily candles (need at least 201)",
+    "ACAA: Insufficient valid daily candles (need at least 201)",
+    "IVAI: Insufficient valid daily candles (need at least 201)",
+    "PLSM: Need at least 240 completed daily candles",
+    "ALMR: Insufficient valid daily candles (need at least 201)"
   ],
   "note": "Progressive partial coverage; old rows can be stale. Yahoo data unofficial. Shariah status is NEVER inferred by the scanner.",
   "strategy": "STHO_V4_EARLY_REVERSAL_RESEARCH"
